@@ -1,0 +1,43 @@
+body {
+    margin:16px;
+    background-color:black;
+
+}
+.container{
+    color:white;
+    display:flex;
+    flex-direction:column;
+    background-color:#1F2937;
+    padding:16px;
+}
+.green-text{
+    color:#10B981;
+}
+h1{
+    margin:0px;
+}
+h6{
+    margin:16px 0;
+    font-size:16px;
+}
+#password-wrapper{
+    display:flex;
+    flex-direction:row;
+    gap:20px;
+    justify-content: start;
+}
+#generate-btn{
+    background-color: #10B981;
+    width:200px;
+    padding:16px;
+    border:0px;
+    border-radius:5px;
+    margin:16px 0;
+}
+p{
+    background-color:white;
+    width:211px;
+    height:39px;
+    border-radius:5px;
+    color:black;
+}
